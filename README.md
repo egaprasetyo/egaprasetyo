@@ -17,7 +17,7 @@
 
 I've spent **4+ years shipping production apps**: Vue, Nuxt, React and Next.js on the front, Laravel APIs and PostgreSQL behind them.
 
-- 🌱 At **Natural Farm** I own the frontend architecture of the e-commerce platform and lead its **Nuxt 2 → Nuxt 4** migration. After the storefront revamp, monthly online sales **nearly doubled** within four months.
+- 🌱 At **Natural Farm** I own the frontend architecture of the e-commerce platform and lead its **Nuxt 2 → Nuxt 4** migration, now in staging. After I revamped the product detail page and fixed cart and checkout bugs, monthly online sales **nearly doubled** within four months.
 - 💐 As a freelancer I designed and built the **Moon Fleurs POS**, a business management PWA that runs a florist's daily orders: 155+ invoices, 150+ clients, role-based Row Level Security and 247 SQL test assertions.
 - 🚚 At **Fleetify.id** I built and maintained a fleet maintenance dashboard with 15+ modules, used by 30+ people to manage 500+ vehicles.
 - 🤖 I work with AI-assisted tools (Claude, ChatGPT) every day, and still review every line that ships.
@@ -28,7 +28,7 @@ I've spent **4+ years shipping production apps**: Vue, Nuxt, React and Next.js o
 | --- | --- | --- |
 | **[Moon Fleurs POS](https://chega-dev.vercel.app/#work)** | POS and business management PWA: orders, invoices, payments, stock and reports | Next.js, Supabase, PostgreSQL |
 | **[Moon Fleurs storefront](https://moon-fleurs-next.vercel.app/)** | Online florist with cart and WhatsApp ordering, connected to the POS by a signed webhook | Next.js, Tailwind CSS, Supabase |
-| **[Natural Farm](https://www.naturalfarm.id)** | Health and wellness e-commerce: storefront revamp, checkout, loyalty games and the Nuxt 4 migration | Nuxt, Vue, Pinia, Laravel 12, Midtrans |
+| **[Natural Farm](https://www.naturalfarm.id)** | Health and wellness e-commerce: PDP revamp, cart and checkout fixes, loyalty games, and a Nuxt 4 migration in staging | Nuxt, Vue, Pinia, Laravel 12, Midtrans |
 | **Fleetify.id** | Internal fleet maintenance system: invoices, tax invoices, reimbursements, parts and work orders | JavaScript, jQuery, Bootstrap, CodeIgniter |
 | **[Tied the Knot](https://github.com/egaprasetyo/tiedtheknot)** | Online wedding invitation with RSVP summary, countdown, gallery, map and music | Nuxt, Tailwind CSS, GSAP |
 | **[chega-dev](https://github.com/egaprasetyo/chega-dev)** | My bilingual portfolio site | Next.js, TypeScript, Tailwind CSS, GSAP |
