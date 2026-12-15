@@ -1,24 +1,67 @@
-# 💫 About Me:
-Dedicated Frontend Developer with over 2 years of experience, specializing in creating responsive and dynamic web applications. I Leverage frameworks like Vue.js, Nuxt.js, React.js, and Next.js to craft dynamic and performant interfaces. My expertise in JavaScript ensures seamless user interactions.<br>I'm passionate about staying current with frontend trends and best practices. Always eager to tackle new challenges and collaborate on projects that push the boundaries of web technology.
+<h1 align="center">Hi, I'm Christianto Ega Prasetyo 👋</h1>
 
+<p align="center">
+  <b>Full-Stack Developer</b> based in Jakarta, Indonesia<br/>
+  I build web products from the interface down to the database.
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/christianto-ega-prasetyo/) 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=egaprasetyo&theme=gotham&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=egaprasetyo&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=egaprasetyo&theme=gotham&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=egaprasetyo&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://chega-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-chega--dev.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/christianto-ega-prasetyo"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:christianto.ega@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=egaprasetyo&icon=2&color=9)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About me
+
+I've spent **4+ years shipping production apps**: Vue, Nuxt, React and Next.js on the front, Laravel APIs and PostgreSQL behind them.
+
+- 🌱 At **Natural Farm** I own the frontend architecture of the e-commerce platform and lead its **Nuxt 2 → Nuxt 4** migration. After the storefront revamp, monthly online sales **nearly doubled** within four months.
+- 💐 As a freelancer I designed and built the **Moon Fleurs POS**, a business management PWA that runs a florist's daily orders: 155+ invoices, 150+ clients, role-based Row Level Security and 247 SQL test assertions.
+- 🚚 At **Fleetify.id** I built and maintained a fleet maintenance dashboard with 15+ modules, used by 30+ people to manage 500+ vehicles.
+- 🤖 I work with AI-assisted tools (Claude, ChatGPT) every day, and still review every line that ships.
+
+### Featured work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[Moon Fleurs POS](https://chega-dev.vercel.app/#work)** | POS and business management PWA: orders, invoices, payments, stock and reports | Next.js, Supabase, PostgreSQL |
+| **[Moon Fleurs storefront](https://moon-fleurs-next.vercel.app/)** | Online florist with cart and WhatsApp ordering, connected to the POS by a signed webhook | Next.js, Tailwind CSS, Supabase |
+| **[Natural Farm](https://www.naturalfarm.id)** | Health and wellness e-commerce: storefront revamp, checkout, loyalty games and the Nuxt 4 migration | Nuxt, Vue, Pinia, Laravel 12, Midtrans |
+| **Fleetify.id** | Internal fleet maintenance system: invoices, tax invoices, reimbursements, parts and work orders | JavaScript, jQuery, Bootstrap, CodeIgniter |
+| **[Tied the Knot](https://github.com/egaprasetyo/tiedtheknot)** | Online wedding invitation with RSVP summary, countdown, gallery, map and music | Nuxt, Tailwind CSS, GSAP |
+| **[chega-dev](https://github.com/egaprasetyo/chega-dev)** | My bilingual portfolio site | Next.js, TypeScript, Tailwind CSS, GSAP |
+
+### Tech stack
+
+**Interface**<br/>
+<img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,ts,js,tailwind,sass,bootstrap,html,css&theme=dark" alt="Vue, Nuxt, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Sass, Bootstrap, HTML, CSS"/>
+
+**Server and data**<br/>
+<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,postgres,supabase,mysql&theme=dark" alt="Laravel, PHP, Node.js, PostgreSQL, Supabase, MySQL"/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,figma,postman,vscode&theme=dark" alt="Git, GitHub, GitHub Actions, Vercel, Figma, Postman, VS Code"/>
+
+### GitHub at a glance
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=egaprasetyo&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=egaprasetyo&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+<img src="https://streak-stats.demolab.com/?user=egaprasetyo&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+### Certifications
+
+- **Core Initiative Frontend Project-Based Internship Program**, Rakamin Academy (2024)
+- **Front-End Developer Course**, Progate (2022)
+- **UI/UX Designer Bootcamp**, Binar Academy (2021)
+
+---
+
+<p align="center">
+  Open to remote, hybrid and on-site roles. Let's build something meaningful together.<br/>
+  <a href="https://chega-dev.vercel.app">chega-dev.vercel.app</a>
+</p>
